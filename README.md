@@ -101,5 +101,6 @@ Estou começando agora na área de cibersegurança e quero conseguir meu primeir
 Me ajude a entender por onde começar, o que estudar primeiro e como montar um portfólio prático.
 ```
 
-💬 Sobre este projeto
+## 💬 Sobre este projeto
+
 Projeto desenvolvido a partir do DIO Agent como parte do desafio GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades da DIO.
