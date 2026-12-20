@@ -89,6 +89,17 @@ Você pode rodar o agente no **Hermes**, **Google Antigravity**, **Claude Code**
 ```text
 Atue como especialista em AppSec. Analise este arquivo app.py de um laboratório meu.
 Identifique possíveis vulnerabilidades, explique o risco e o impacto, cite a técnica relacionada (como MITRE ATT&CK / OWASP) e mostre como corrigir.
+```
+
+```text
+Tenho um servidor Ubuntu em máquina virtual de laboratório que quero expor para testar um serviço web.
+Antes de sugerir comandos, me faça as perguntas necessárias para entender o cenário e me ajude a identificar os riscos.
+```
+
+```text
+Estou começando agora na área de cibersegurança e quero conseguir meu primeiro estágio.
+Me ajude a entender por onde começar, o que estudar primeiro e como montar um portfólio prático.
+```
 
 💬 Sobre este projeto
 Projeto desenvolvido a partir do DIO Agent como parte do desafio GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades da DIO.
