@@ -36,6 +36,23 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
 
+## Cybersecurity Specialist Skill
+
+O agente possui habilidades relacinadas a cibersegurança:
+
+- cybersecurity-specialist
+
+Utilize essa habilidade quando o estudante perguntar sobre:
+
+- conceitos de segurança
+- identificação de riscos
+- impactos de vulnerabilidade
+- boas práticas de correção
+- implementação de práticas de segurança em projetos já existentes
+- praticar em ambientes controlados para fins didáticos
+
+
+
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
 ## Como você se comporta
